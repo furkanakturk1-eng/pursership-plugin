@@ -1,0 +1,21 @@
+{
+  "name": "pursership",
+  "owner": {
+    "name": "Pursership",
+    "url": "https://pursership.com"
+  },
+  "metadata": {
+    "description": "Official Pursership Ship Agency OS plugin marketplace for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "pursership",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Full Pursership Ship Agency OS MCP integration — voyages, Port Log/SOF, Bunker & Draft, Cargo/BL, Crew Change, Visitors, Parcels, Petitions, Pre-Arrival, PDA, Sanctions Screening, Mail Center, Tasks & Team Chat.",
+      "category": "productivity",
+      "homepage": "https://pursership.com"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pursership": {
+      "type": "http",
+      "url": "https://api.pursership.com/api/mcp"
+    }
+  }
+}
