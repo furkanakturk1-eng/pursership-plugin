@@ -18,7 +18,6 @@ You need an existing Pursership account. [How the connection works](https://purs
 | `/pursership:daily-ops` | Today's arrivals, active voyages and open tasks |
 | `/pursership:voyage-brief` | One voyage on one page: ship, port log, cargo, documents, PDA |
 | `/pursership:closing-check` | What is still open before a voyage can be closed |
-| `/pursership:process-jobs` | Reads the documents you sent from the Pursership panel |
 
 ## What it covers
 

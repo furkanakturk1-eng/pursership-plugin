@@ -1,9 +1,9 @@
 ---
 name: pursership
-description: Operate Pursership Ship Agency OS via MCP — manage voyages, Port Log/SOF, Bunker & Draft, Cargo/BL, Crew Change, Visitors, Parcels, Petitions, Pre-Arrival documents, PDA, Master's Declaration, Fleet, IACS Registry, OFAC/EU/UN Sanctions Screening, Companies, People, Mail Groups, Mail Center, Tasks, Reminders, and Team Chat.
+description: Operate Pursership via MCP — manage voyages, Port Log/SOF, Bunker & Draft, Cargo/BL, Crew Change, Visitors, Parcels, Petitions, Pre-Arrival documents, PDA, Master's Declaration, Fleet, IACS Registry, OFAC/EU/UN Sanctions Screening, Companies, People, Mail Groups, Mail Center, Tasks, Reminders, and Team Chat.
 ---
 
-# Pursership — Ship Agency OS Skill
+# Pursership Skill
 
 Use the `pursership` MCP server whenever the user asks about maritime ship agency operations, vessels, voyages, port calls, crew changes, PDA disbursements, pre-arrival compliance, sanctions screening, agency emails, or team operations.
 
@@ -40,10 +40,6 @@ Use the `pursership` MCP server whenever the user asks about maritime ship agenc
 - Call `get_pre_arrival_status` to check missing/expired ship and crew documents, `list_ai_extractions` for AI-parsed mail attachments, `review_ai_extraction` to approve or reject one after the user decides, and `mark_pre_arrival_doc_received` for manually received documents.
 - Read an uploaded file or a mail attachment with `get_document`; file a mail attachment to the voyage with `save_document`; give the user a download link with `export_document`.
 - Call `get_voyage_closing_checklist` before marking a voyage `COMPLETED` via `update_voyage`.
-
-### 4b. Documents sent from the panel
-- When the user says "bekleyen belgeleri analiz et" or "analyze the documents waiting in Pursership": `list_ai_jobs`, then for each job `get_ai_job` (brief, then every `file_key`, with `page` for long PDFs), then one `submit_ai_job_result` with all documents.
-- The results wait for the user's approval on the Pre-Arrival screen. You cannot approve suggestions you prepared.
 
 ### 5. Proforma Disbursement Account (PDA)
 - Manage line items and calculate USD totals with `list_pda_items`, `add_pda_item`, `update_pda_item`, `delete_pda_item`; replace the whole list with `set_pda_items`.

@@ -16,8 +16,8 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Productivity",
-      "version": "1.0.2",
-      "description": "Pursership Ship Agency OS plugin for OpenAI Codex & ChatGPT — full maritime ERP control via Streamable HTTP MCP."
+      "version": "1.0.3",
+      "description": "Pursership plugin for OpenAI Codex & ChatGPT — full maritime ERP control via Streamable HTTP MCP."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "name": "pursership",
-  "displayName": "Pursership — Ship Agency OS",
-  "version": "1.0.2",
-  "description": "Connect OpenAI Codex & ChatGPT to Pursership Ship Agency OS via Streamable HTTP MCP with OAuth 2.1. Full maritime agency operations: voyages, Port Log/SOF, Bunker & Draft, Cargo/BL, Crew Change, Visitors, Parcels, Petitions, Pre-Arrival, PDA, Master's Declaration, Fleet & Sanctions, Mail Center, Tasks, and Team Chat.",
+  "displayName": "Pursership",
+  "version": "1.0.3",
+  "description": "Connect OpenAI Codex & ChatGPT to Pursership via Streamable HTTP MCP with OAuth 2.1. Full maritime agency operations: voyages, Port Log/SOF, Bunker & Draft, Cargo/BL, Crew Change, Visitors, Parcels, Petitions, Pre-Arrival, PDA, Master's Declaration, Fleet & Sanctions, Mail Center, Tasks, and Team Chat.",
   "author": {
     "name": "Pursership",
     "url": "https://pursership.com"

@@ -1,7 +1,7 @@
 {
   "name": "pursership",
-  "displayName": "Pursership — Ship Agency OS",
-  "version": "1.0.2",
+  "displayName": "Pursership",
+  "version": "1.0.3",
   "description": "Run your ship agency work in Pursership from Claude: voyages, port log, cargo, crew change, pre-arrival documents, PDA, sanctions check, mail and tasks. With full access it can also send email, delete records and, for admins, manage users. Requires a Pursership account.",
   "author": {
     "name": "Pursership",
@@ -9,7 +9,10 @@
   },
   "homepage": "https://pursership.com",
   "license": "MIT",
+  "documentationUrl": "https://pursership.com/claude?lang=en",
+  "supportUrl": "https://pursership.com/iletisim",
   "privacyPolicyUrl": "https://pursership.com/privacy/",
+  "termsOfServiceUrl": "https://pursership.com/terms",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "pursership",
