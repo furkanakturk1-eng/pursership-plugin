@@ -26,15 +26,25 @@ You need an existing Pursership account. [How the connection works](https://purs
 - **People on board:** crew changes, visitors, parcels, petitions
 - **Documents:** pre-arrival checklist, Master's Declaration, reading and filing uploaded documents
 - **Costs:** proforma disbursement account (PDA)
-- **Fleet:** ship records, IACS class registry search, AIS position, sanctions check
+- **Fleet:** ship records, IACS class registry search, sanctions check
 - **Office:** companies, contacts, mail, tasks, reminders, team messages, settings
+
+## What it can do in your name
+
+With **full access**, the server's tools can:
+
+- **Add and change** the records listed above, and your settings.
+- **Send** email from your connected mailbox (or from Pursership's address if none is connected), missing-document mails to a voyage's mail groups, and messages to your team. They can also save automation rules that send mail on their own.
+- **Delete** voyages with everything in them, and single records such as port log entries, documents, ships, companies, contacts, tasks and notes. This cannot be undone. They can also archive inbox mail, report it as spam or move it to trash.
+- **Change access**, for administrators only: invite users, change their name or role, and disable accounts.
+
+They cannot make payments and do not publish anything publicly. With **read only**, they cannot add, change, send or delete anything.
 
 ## Data access and privacy
 
 - The plugin ships no local code, hook or script. It contains one remote MCP address, one skill and four commands.
 - It connects only to `https://api.pursership.com`, over OAuth 2.1 with PKCE. You approve the connection on Pursership's own page.
-- **Full access** lets the tools do whatever your role can do in Pursership: read, change and delete records, send email and, for admins, manage users and settings.
-- **Read only** lets them read the same records, but not change or send anything.
+- The tools can never do more than your own role can do in Pursership.
 - Records can include crew names and passport or identity numbers, because port calls need them. The data the tools return is processed by your AI provider.
 - Passwords, mailbox connections and access keys stay out of reach.
 - To end the connection, open the AI agent window in Pursership and click **Disconnect**.
