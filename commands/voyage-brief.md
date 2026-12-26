@@ -3,9 +3,9 @@ description: Generate a complete Captain & Operator Voyage Brief for a Pursershi
 argument-hint: [vessel name or voyage code]
 ---
 
-Prepare a clear, structured maritime **Voyage Brief** for `$ARGUMENTS` using the `pursership` MCP tools:
+Prepare a clear, structured maritime **Voyage Brief** for the voyage the user named (vessel name or voyage code), using the `pursership` MCP tools:
 
-1. Locate the voyage using `get_voyage_details` (or `list_voyages` if `$ARGUMENTS` is empty — pick the nearest active voyage).
+1. Locate the voyage using `get_voyage_details` (or `list_voyages` if none was named: pick the nearest active voyage).
 2. Also fetch `get_bunker_draft`, `get_pre_arrival_status`, and `list_pda_items` for that voyage.
 3. Present a concise, executive-ready brief with:
    - **Vessel & Voyage**: Ship name, IMO, flag, voyage code, port/terminal, ETA/ETD, cargo & quantity.

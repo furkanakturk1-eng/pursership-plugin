@@ -41,7 +41,7 @@ They cannot make payments and do not publish anything publicly. With **read only
 
 ## Data access and privacy
 
-- The plugin ships no local code, hook or script. It contains one remote MCP address, one skill and four commands.
+- The plugin runs nothing on your computer. It contains one remote MCP address, one skill and three commands.
 - It connects only to `https://api.pursership.com`, over OAuth 2.1 with PKCE. You approve the connection on Pursership's own page.
 - The tools can never do more than your own role can do in Pursership.
 - Records can include crew names and passport or identity numbers, because port calls need them. The data the tools return is processed by your AI provider.
@@ -50,24 +50,10 @@ They cannot make payments and do not publish anything publicly. With **read only
 
 [Privacy policy](https://pursership.com/privacy) · [Terms](https://pursership.com/terms) · Support: info@pursership.com
 
-## Install
+## Getting started
 
-**Claude Code**
-
-```
-/plugin marketplace add furkanakturk1-eng/pursership-plugin
-/plugin install pursership@pursership
-```
-
-**Codex**
-
-```
-codex plugin marketplace add furkanakturk1-eng/pursership-plugin
-codex plugin add pursership@pursership
-```
-
-The first request opens the Pursership permission page in your browser.
+Add the plugin, then ask your first question. The Pursership permission page opens in your browser, and you choose full access or read only there.
 
 ## Türkçe
 
-Pursership, gemi acentelerinin liman operasyonunu yürüttüğü sistemdir. Bu eklenti Claude ve Codex'i kendi Pursership hesabınıza bağlar: seferlerinizi, belgelerinizi ve maillerinizi sorar, kayıtları ona girdirirsiniz. Kurulum komutları yukarıdakilerle aynıdır; ilk istekte açılan sayfada **Tam yetki** ya da **Yalnız okuma** seçersiniz. Ayrıntılar: [pursership.com/claude](https://pursership.com/claude)
+Pursership, gemi acentelerinin liman operasyonunu yürüttüğü sistemdir. Bu eklenti Claude ve Codex'i kendi Pursership hesabınıza bağlar: seferlerinizi, belgelerinizi ve maillerinizi sorar, kayıtları ona girdirirsiniz. İlk istekte açılan sayfada **Tam yetki** ya da **Yalnız okuma** seçersiniz. Ayrıntılar: [pursership.com/claude](https://pursership.com/claude)

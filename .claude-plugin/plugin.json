@@ -1,7 +1,7 @@
 {
   "name": "pursership",
   "displayName": "Pursership",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Run your ship agency work in Pursership from Claude: voyages, port log, cargo, crew change, pre-arrival documents, PDA, sanctions check, mail and tasks. With full access it can also send email, delete records and, for admins, manage users. Requires a Pursership account.",
   "author": {
     "name": "Pursership",
@@ -25,8 +25,5 @@
     "port-log",
     "pda",
     "sanctions"
-  ],
-  "mcpServers": "./.mcp.json",
-  "skills": "./skills/",
-  "commands": "./commands/"
+  ]
 }
